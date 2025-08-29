@@ -61,6 +61,52 @@ Finally, verify the new endpoint is working by trying it out by going to the `/d
 
 
 
+## 🚀 Getting Started
+
+Follow these steps to run the Travel Weather API locally:
+
+### Prerequisites
+
+- Python 3.10+ (already set up in the dev container)
+- [VS Code](https://code.visualstudio.com/) with Dev Containers extension (recommended)
+- Docker (if using Dev Containers)
+
+### Run in Dev Container (Recommended)
+
+1. Open the project in VS Code.
+2. When prompted, reopen in the dev container.
+3. The API server will start automatically on port 8000.
+
+### Run Locally (Without Dev Container)
+
+1. Install dependencies:
+    ```sh
+    pip install -r requirements.txt
+    ```
+2. Start the API server:
+    ```sh
+    uvicorn main:app --reload
+    ```
+3. Open the API docs in your browser:
+    ```sh
+    $BROWSER http://localhost:8000/docs
+    ```
+
+### Running Tests
+
+Run all tests using pytest:
+```sh
+pytest
+```
+
+### API Endpoints
+
+- `/countries`: List all available countries.
+- `/countries/{country}`: List cities for a given country.
+- `/countries/{country}/{city}/{month}`: Get historical weather data for a city and month.
+
+#
+
 # Legal Notices
 
 Microsoft and any contributors grant you a license to the Microsoft documentation and other content
